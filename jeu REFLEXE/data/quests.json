@@ -1,0 +1,14 @@
+{
+  "survive_60": {
+    "progress": 0,
+    "done": false
+  },
+  "dash_precision": {
+    "progress": 0,
+    "done": false
+  },
+  "drones_evade": {
+    "progress": 0,
+    "done": false
+  }
+}
